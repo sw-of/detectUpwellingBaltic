@@ -349,3 +349,4 @@ timestamp_utc,upwelling_predicted,net_wind_hours,details
 2026-11-28 16:25,Nein,0,"Kriterien im Prognosezeitraum nicht erfuellt"
 2026-11-28 16:25,Nein,0,"Kriterien im Prognosezeitraum nicht erfuellt"
 2026-11-29 00:50,Nein,0,"Kriterien im Prognosezeitraum nicht erfuellt"
+2026-11-29 07:59,Ja,55,"Event-Dauer: 55h (49h Wind aktiv (⌀: 4.6m/s, 265°)) von 2026-12-04 05:00 bis 2026-12-06 11:00 UTC"
