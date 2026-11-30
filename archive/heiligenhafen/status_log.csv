@@ -353,3 +353,5 @@ timestamp_utc,upwelling_predicted,net_wind_hours,details
 2026-11-29 21:28,Ja,62,"Event-Dauer: 62h (59h Wind aktiv (⌀: 6.4m/s, 150°)) von 2026-11-27 10:00 bis 2026-11-29 23:00 UTC"
 2026-11-29 21:28,Ja,62,"Event-Dauer: 62h (59h Wind aktiv (⌀: 6.4m/s, 149°)) von 2026-11-27 10:00 bis 2026-11-29 23:00 UTC"
 2026-11-29 21:28,Ja,62,"Event-Dauer: 62h (58h Wind aktiv (⌀: 6.4m/s, 152°)) von 2026-11-27 10:00 bis 2026-11-29 23:00 UTC"
+2026-11-30 09:05,Nein,0,"Kriterien im Prognosezeitraum nicht erfuellt"
+2026-11-30 09:05,Nein,0,"Kriterien im Prognosezeitraum nicht erfuellt"
