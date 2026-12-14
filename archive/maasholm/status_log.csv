@@ -407,3 +407,6 @@ timestamp_utc,upwelling_predicted,net_wind_hours,details
 2026-12-12 23:24,Ja,66,"Event-Dauer: 66h (60h Wind aktiv (⌀: 6.1m/s, 246°)) von 2026-12-14 22:00 bis 2026-12-17 15:00 UTC"
 2026-12-13 13:55,Ja,62,"Event-Dauer: 62h (56h Wind aktiv (⌀: 6.8m/s, 254°)) von 2026-12-15 00:00 bis 2026-12-17 13:00 UTC"
 2026-12-13 13:55,Ja,62,"Event-Dauer: 62h (56h Wind aktiv (⌀: 6.8m/s, 254°)) von 2026-12-15 00:00 bis 2026-12-17 13:00 UTC"
+2026-12-14 08:46,Ja,65,"Event-Dauer: 65h (59h Wind aktiv (⌀: 6.7m/s, 248°)) von 2026-12-14 16:00 bis 2026-12-17 08:00 UTC"
+2026-12-14 08:46,Ja,65,"Event-Dauer: 65h (59h Wind aktiv (⌀: 6.7m/s, 248°)) von 2026-12-14 16:00 bis 2026-12-17 08:00 UTC"
+2026-12-14 08:46,Ja,65,"Event-Dauer: 65h (59h Wind aktiv (⌀: 6.7m/s, 248°)) von 2026-12-14 16:00 bis 2026-12-17 08:00 UTC"
